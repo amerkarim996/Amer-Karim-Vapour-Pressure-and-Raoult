@@ -1,0 +1,19 @@
+{
+  "name": "amer-karim-vapour-pressure-and-raoult",
+  "version": "1.0.0",
+  "description": "The vapour pressure of an ideal mixture, the relative lowering of vapour pressure and the molar mass of an unknown solute - an Arabic chemistry study tool",
+  "main": "lib.js",
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "chemistry",
+    "solutions",
+    "vapour pressure",
+    "raoult",
+    "arabic",
+    "thanawiya"
+  ],
+  "author": "Amer Karim",
+  "license": "MIT"
+}
